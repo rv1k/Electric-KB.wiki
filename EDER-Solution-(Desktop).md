@@ -1,2 +1,2 @@
 # EDER Solution (Desktop)
-#### EDER Solution (Desktop) - [GitHub URL of - PGE.Desktop.EDER.sln](https://github.com/pgetech/gis-foundation-ed-ederinterface/blob/Main-O%26M/PGE_Desktop/PGE.Desktop.EDER/PGE.Desktop.EDER.sln)
+  * EDER Solution (Desktop) - [GitHub URL of - PGE.Desktop.EDER.sln](https://github.com/pgetech/gis-foundation-ed-ederinterface/blob/Main-O%26M/PGE_Desktop/PGE.Desktop.EDER/PGE.Desktop.EDER.sln)
