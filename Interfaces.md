@@ -1,1 +1,2 @@
 # 1. SAP ED06 and ED013 Solution Interfaces
+   * SAP ED06 and 013 Solution (Interfaces) - [GitHub URL of - PGE.Interfaces.SAP.sln](https://github.com/pgetech/gis-foundation-ed-ederinterface/blob/Main-O%26M/PGE_Interfaces/SAP/PGE.Interfaces.ED006_0013/PGE.Interfaces.SAP.sln)
